@@ -1,0 +1,32 @@
+# Dépendances principales pour la plateforme RAG Multimodal & Multi-Agent LangGraph
+
+# Core & Settings
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+
+# Extraction & Parsing Documentaire
+pymupdf>=1.24.0
+pillow>=10.3.0
+
+# Embeddings Multimodaux & Vision
+torch>=2.2.0
+torchvision>=0.17.0
+open-clip-torch>=2.24.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+
+# Base Vectorielle
+chromadb>=0.5.0
+
+# LLM, LangChain & LangGraph
+langchain>=0.2.0
+langchain-core>=0.2.0
+langgraph>=0.1.0
+langchain-openai>=0.1.0
+openai>=1.30.0
+
+# Interface Utilisateur & Dataviz
+streamlit>=1.35.0
+matplotlib>=3.8.0
+
