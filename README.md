@@ -1,5 +1,7 @@
 # 🤖 Plateforme RAG Multimodal & Système Multi-Agent avec LangGraph
 
+[Télécharger le rapport d’exécution avec captures réelles (PDF)](./Compte-rendu-execution-devoir-3.pdf)
+
 [Télécharger le compte rendu du devoir n° 3 (PDF)](./Compte-rendu-devoir-3.pdf)
 
 Le rapport présente l’architecture, le test d’extraction relancé et les résultats du notebook pour l’indexation, la recherche multimodale et les appels d’agent.
